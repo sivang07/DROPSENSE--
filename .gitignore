@@ -1,0 +1,12 @@
+.venv/
+DropSense/.venv/
+DropSense/dropsense/venv/
+DropSense/dropsense/venv_old/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
